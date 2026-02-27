@@ -1,0 +1,34 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs and runtime files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment files (keep only .env.example)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Docker
+**/Dockerfile.prod
+
+# Misc
+coverage/
+*.tsbuildinfo
