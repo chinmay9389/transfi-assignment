@@ -150,3 +150,6 @@ Ensure the backend is running on `http://localhost:4000` so the proxy works.
 - **Testing**: add unit tests for services/controllers and component tests for the frontend (Jest/React Testing Library) plus minimal integration tests.
 - **Observability**: integrate request logging, basic metrics, and health/readiness endpoints for production monitoring.
 - **Deployment configuration**: add CI workflows, environment-specific configs (dev/stage/prod), and parameterize Docker images for different environments.
+
+## Screenshot
+<img width="1279" height="672" alt="image" src="https://github.com/user-attachments/assets/e4e58c10-bb84-4771-8a25-f39349a633cb" />
